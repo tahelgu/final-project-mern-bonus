@@ -1,0 +1,9 @@
+client/node_modules/
+server/node_modules/
+client/.env
+server/.env
+server/uploads/
+
+.DS_Store
+Thumbs.db
+npm-debug.log*
